@@ -24,6 +24,7 @@ Trimmed features:
     - Todo:
         - hide newsletter
         - hide compare products
+        - hide recently viewed
         - filter footer for unneeded links
             - customer service
             - privacy policy
